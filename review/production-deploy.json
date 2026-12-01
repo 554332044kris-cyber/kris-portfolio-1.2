@@ -1,11 +1,9 @@
 {
-  "id": "6b0e48202c97ebcd5264ed8d",
+  "id": "6b0e4df54ebd96f7648122e3",
   "site_id": "6c3965f7-c068-404b-aadd-ad2ab9ca54a9",
-  "state": "ready",
-  "deploy_ssl_url": "https://6b0e48202c97ebcd5264ed8d--kris-yuan.netlify.app",
+  "state": "new",
+  "deploy_ssl_url": "https://6b0e4df54ebd96f7648122e3--kris-yuan.netlify.app",
   "ssl_url": "https://kris-yuan.netlify.app",
   "context": "production",
-  "production": true,
-  "source_commit": "69b7123",
-  "url": "https://kris-yuan.netlify.app/"
+  "production": true
 }
