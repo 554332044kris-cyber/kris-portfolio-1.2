@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "url": "http://127.0.0.1:8127/",
+  "layouts": [
+    {
+      "width": 1440,
+      "scroll": 1440
+    },
+    {
+      "width": 1024,
+      "scroll": 1024
+    },
+    {
+      "width": 768,
+      "scroll": 768
+    },
+    {
+      "width": 390,
+      "scroll": 390
+    },
+    {
+      "width": 375,
+      "scroll": 375
+    },
+    {
+      "width": 320,
+      "scroll": 320
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "checks": [
+    "drag cards without opening modal",
+    "click and keyboard case access",
+    "four service tabs and arrow keys",
+    "native inquiry dialog",
+    "service preselection and email draft",
+    "clipboard",
+    "horizontal carousel controls",
+    "17 original cases",
+    "AI video player",
+    "mobile tabs and case view",
+    "reduced motion",
+    "no page overflow"
+  ]
+}

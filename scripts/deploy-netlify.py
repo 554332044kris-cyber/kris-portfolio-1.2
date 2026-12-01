@@ -24,7 +24,7 @@ lookup={}
 for file in sorted((ROOT/'site-dist').rglob('*')):
     if not file.is_file():continue
     key='/'+file.relative_to(ROOT/'site-dist').as_posix();digest=hashlib.sha1(file.read_bytes()).hexdigest();files[key]=digest;lookup[digest]=(key,file)
-created=request('POST','/sites/'+SITE+'/deploys',{'files':files,'draft':not args.production,'title':'KRIS personal brand and commercial services — 2026-12-01'})
+created=request('POST','/sites/'+SITE+'/deploys',{'files':files,'draft':not args.production,'title':'KRIS visual and interactive brand site — 2026-12-01'})
 deploy_id=created['id']
 result={k:created.get(k) for k in ['id','site_id','state','deploy_ssl_url','ssl_url','context']};result['production']=args.production
 (ROOT/'review'/('production-deploy.json' if args.production else 'preview-deploy.json')).write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
