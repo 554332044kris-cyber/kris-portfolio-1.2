@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://554332044kris-cyber.github.io/kris-portfolio-1.2/sitemap.xml
+Sitemap: https://kris-yuan.netlify.app/sitemap.xml

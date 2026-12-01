@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "layouts": [
+    {
+      "width": 1440,
+      "scroll": 1440,
+      "broken": []
+    },
+    {
+      "width": 1024,
+      "scroll": 1024,
+      "broken": []
+    },
+    {
+      "width": 768,
+      "scroll": 768,
+      "broken": []
+    },
+    {
+      "width": 390,
+      "scroll": 390,
+      "broken": []
+    },
+    {
+      "width": 375,
+      "scroll": 375,
+      "broken": []
+    },
+    {
+      "width": 320,
+      "scroll": 320,
+      "broken": []
+    }
+  ],
+  "errors": [],
+  "missing": [],
+  "checks": [
+    "six homepage filters",
+    "17 original case views",
+    "saved case copy preserved",
+    "AI video player",
+    "service inquiry selection",
+    "clipboard and email draft",
+    "mobile navigation",
+    "320–1440px layout",
+    "no broken homepage images",
+    "no JavaScript errors or HTTP errors"
+  ]
+}
