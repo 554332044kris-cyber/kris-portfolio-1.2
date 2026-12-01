@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "url": "https://6b0e47ac48329ea043812418--kris-yuan.netlify.app/",
+  "url": "https://kris-yuan.netlify.app/",
   "checks": [
     "live homepage",
     "image decoding",
@@ -8,5 +8,5 @@
     "mobile menu",
     "mobile overflow"
   ],
-  "checked_at": "2026-12-01T04:08:30.088Z"
+  "checked_at": "2026-12-01T04:09:24.256Z"
 }
